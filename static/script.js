@@ -1928,7 +1928,7 @@ function SF_renderTable() {
                                 <th>Footing Width (m)</th>
                                 <th>No. of Bars along L</th>
                                 <th>No. of Bars along W</th>
-                                <th>Clear Cover (mm)</th>
+                                <th>Clear Cover (m)</th>
                                 <th>Qty</th>
                             </tr>
                         </thead>
@@ -1950,9 +1950,9 @@ function SF_renderTable() {
                                 <th>No. of Main Bars</th>
                                 <th>Column Length (m)</th>
                                 <th>Column Width (m)</th>
-                                <th>Spacing (mm)</th>
+                                <th>Spacing (m)</th>
                                 <th>Height (m)</th>
-                                <th>Clear Cover (mm)</th>
+                                <th>Clear Cover (m)</th>
                                 <th>Qty</th>
                             </tr>
                         </thead>
@@ -2461,9 +2461,9 @@ function SC_renderTable() {
                             <th>No. of Main Bars</th>
                             <th>Column Length (m)</th>
                             <th>Column Width (m)</th>
-                            <th>Spacing (mm)</th>
+                            <th>Spacing (m)</th>
                             <th>Height (m)</th>
-                            <th>Clear Cover (mm)</th>
+                            <th>Clear Cover (m)</th>
                             <th>Qty</th>
                         </tr>
                     </thead>
